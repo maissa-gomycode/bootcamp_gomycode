@@ -1,0 +1,40 @@
+[
+    {
+        "titre": "Tendances de l'intelligence artificielle en 2025",
+        "auteur": "Dr Sarah Lee",
+        "date_de_publication": "2025-05-01",
+        "mots_cles": [
+            "intelligence artificielle",
+            "deep learning",
+            "machine learning",
+            "éthique de l'IA"
+        ],
+        "type_document": "rapport",
+        "nom_fichier": "document1.txt"
+    },
+    {
+        "titre": "Changement climatique et agriculture",
+        "auteur": "John Smith",
+        "date_de_publication": "2024-09-15",
+        "mots_cles": [
+            "développement durable",
+            "pratiques agricoles",
+            "politiques environnementales"
+        ],
+        "type_document": "article",
+        "nom_fichier": "document2.txt"
+    },
+    {
+        "titre": "Les nouvelles technologies dans l'éducation",
+        "auteur": "Marie Dupont",
+        "date_de_publication": "2026-01-10",
+        "mots_cles": [
+            "EdTech",
+            "intelligence artificielle",
+            "apprentissage en ligne",
+            "innovation pédagogique"
+        ],
+        "type_document": "rapport",
+        "nom_fichier": "document3.txt"
+    }
+]
